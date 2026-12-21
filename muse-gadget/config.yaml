@@ -1,4 +1,4 @@
-name: "Muse Gadget"
+name: "Kim's Muse Gadget"
 slug: "muse_gadget"
 description: "Bridge Meta Muse personal AI agent to Home Assistant using the Muse Gadget SDK"
 version: "1.2.1"
